@@ -32,6 +32,7 @@ My research interest includes **<span style="color: #007bff;">multimodal retriev
 <span style="color: #007bff;">**I am actively seeking Ph.D. positions for Fall 2027.**</span> Feel free to reach out if my research background aligns with your group!
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 New paper on causal reasoning for multimodal embeddings (Causal-R1) released on arXiv.
 - *2026.09*: &nbsp;🎉🎉 New paper on constraint-aware image-to-CAD generation (ConCAD) released on arXiv.
 - *2026.09*: &nbsp;🎉🎉 New paper on visual agent harness for parametric CAD modeling (Vision2CAD) released on arXiv.
 - *2026.09*: &nbsp;🎉🎉 New paper on training-free 3D point cloud adaptation (Refine Then Fusion) released on arXiv.
@@ -96,6 +97,20 @@ My research interest includes **<span style="color: #007bff;">multimodal retriev
 </div>
 
 # 📝 Publications
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/causal-r1.png' alt="Causal-R1 framework" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Unlocking the Embedding Potential of MLLMs through Causal Reasoning](https://arxiv.org/abs/2612.24726) [Co-first author]
+
+<strong style="color: #007bff;">Hang Cheng</strong>\*, Xinmeng Zuo\*, Mingzhou Jiang\*, Zhongjiang He, Tieliang Gong, Long Zeng, Jiang Liu, Hao Sun
+
+\* Equal contribution
+
+- Causal-R1 prunes redundant reasoning steps and assigns credit to individual tokens, improving multimodal retrieval while reducing inference latency.
+
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/concad.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
