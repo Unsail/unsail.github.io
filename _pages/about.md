@@ -20,7 +20,7 @@ AIGC:
 
 I am a master's student at the Institute of Data and Information, Tsinghua Shenzhen International Graduate School, Tsinghua University, advised by [Long Zeng](https://jackyzengl.github.io/). I earned my bachelor's degree from Northeastern University in 2024, ranking first in my class of 55.
 
-I study **<span style="color: #007bff;">multimodal retrieval</span>**. My recent work asks which reasoning steps help **<span style="color: #007bff;">multimodal large language models</span>** find the right match and which can be skipped to make retrieval faster. I also work on **<span style="color: #007bff;">3D shape retrieval and CAD generation</span>** from sketches and images.
+My research focuses on **<span style="color: #007bff;">reasoning</span>** and **<span style="color: #007bff;">embedding learning</span>** in multimodal large language models. I also work on **<span style="color: #007bff;">3D shape retrieval and CAD generation</span>** from sketches and images.
 
 <span style="color: #007bff;">**I am seeking Ph.D. positions for Fall 2027.**</span> If our research interests overlap, please [get in touch](mailto:chenghan24@mails.tsinghua.edu.cn).
 
@@ -67,11 +67,21 @@ I study **<span style="color: #007bff;">multimodal retrieval</span>**. My recent
 
 <div style="display: flex; align-items: center; gap: 28px; margin: 1.6rem 0 2.2rem 0;">
   <div style="flex: 0 0 160px; text-align: center;">
+    <img src="images/bytedance.svg" alt="ByteDance" style="width: 150px; height: auto;">
+  </div>
+  <div style="flex: 1;">
+    <p style="margin: 0; font-size: 1.05em;"><strong>ByteDance</strong></p>
+    <p style="margin: 6px 0 0 0; color: #666;"><em>2026.11 - Present</em> · Intern, Self-Evolving Agents</p>
+  </div>
+</div>
+
+<div style="display: flex; align-items: center; gap: 28px; margin: 1.6rem 0 2.2rem 0;">
+  <div style="flex: 0 0 160px; text-align: center;">
     <img src="images/teleai_logo.png" alt="TeleAI" style="height: 64px; width: auto;">
   </div>
   <div style="flex: 1;">
     <p style="margin: 0; font-size: 1.05em;"><strong>TeleAI - Xingchen AGI Lab</strong></p>
-    <p style="margin: 6px 0 0 0; color: #666;"><em>2026.08 - now</em> · Research Intern, Multimodal LLM Algorithm, Beijing</p>
+    <p style="margin: 6px 0 0 0; color: #666;"><em>2026.08 - 2026.10</em> · Research Intern, Multimodal LLM Algorithm, Beijing</p>
   </div>
 </div>
 
@@ -141,7 +151,7 @@ Chenghao Zhang, Hanyu Zhao, <strong style="color: #007bff;">Hang Cheng</strong>,
 </div>
 </div>
 
-## 3D Vision & CAD
+## 3D CAD & Sketch
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/concad.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -207,6 +217,20 @@ Xi Cheng, Chenxi Zhai, <strong style="color: #007bff;">Hang Cheng</strong>, Ming
 </div>
 </div>
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2025</div><img src='images/SDGraph.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[SDGraph: Multi-Level Sketch Representation Learning by Sparse-Dense Graph Architecture](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=DPvWtDcAAAAJ&citation_for_view=DPvWtDcAAAAJ:IjCSPb-OGe4C)
+
+XiCheng, Pingfa Feng, Mingyu Fan, Zhichao Liao, <strong style="color: #007bff;">Hang Cheng</strong>, Long Zeng
+
+[**Scholar**](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=DPvWtDcAAAAJ&citation_for_view=DPvWtDcAAAAJ:IjCSPb-OGe4C) <strong><span class='show_paper_citations' data='DPvWtDcAAAAJ:IjCSPb-OGe4C'></span></strong>
+
+- Multi-level sketch representation learning via a sparse-dense graph architecture.
+
+</div>
+</div>
+
 ## Other Publications
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Neurocomputing 2026</div><img src='images/MAANet.png' alt="sym" width="100%"></div></div>
@@ -221,20 +245,6 @@ Muyan He\*, <strong style="color: #007bff;">Hang Cheng</strong>\*, Xin Di, Yubin
 [**Scholar**](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=DPvWtDcAAAAJ&citation_for_view=DPvWtDcAAAAJ:zYLM7Y9cAGgC) <strong><span class='show_paper_citations' data='DPvWtDcAAAAJ:zYLM7Y9cAGgC'></span></strong>
 
 - A lightweight multi-axis adaptation network for efficient image super-resolution, published in Neurocomputing (JCR Q1).
-
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2025</div><img src='images/SDGraph.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[SDGraph: Multi-Level Sketch Representation Learning by Sparse-Dense Graph Architecture](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=DPvWtDcAAAAJ&citation_for_view=DPvWtDcAAAAJ:IjCSPb-OGe4C)
-
-XiCheng, Pingfa Feng, Mingyu Fan, Zhichao Liao, <strong style="color: #007bff;">Hang Cheng</strong>, Long Zeng
-
-[**Scholar**](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=DPvWtDcAAAAJ&citation_for_view=DPvWtDcAAAAJ:IjCSPb-OGe4C) <strong><span class='show_paper_citations' data='DPvWtDcAAAAJ:IjCSPb-OGe4C'></span></strong>
-
-- Multi-level sketch representation learning via a sparse-dense graph architecture.
 
 </div>
 </div>
