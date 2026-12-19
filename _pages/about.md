@@ -16,20 +16,13 @@ AIGC:
   ReservedCode2: 'aecd7cde-ef97-459f-bb6f-5a8a58141b8c'
 ---
 
-{% if site.google_scholar_stats_use_cdn %}
-{% assign gsDataBaseUrl = "https://cdn.jsdelivr.net/gh/" | append: site.repository | append: "@" %}
-{% else %}
-{% assign gsDataBaseUrl = "https://raw.githubusercontent.com/" | append: site.repository | append: "/" %}
-{% endif %}
-{% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
-
 <span class='anchor' id='about-me'></span>
 
-I am currently pursuing the M.Sc. degree at Institute of Data and Information of Tsinghua Shenzhen International Graduate School, Tsinghua University, advised by [Long Zeng](https://jackyzengl.github.io/). Before that, I received a bachelor's degree from Northeastern University in 2024.
+I am a master's student at the Institute of Data and Information, Tsinghua Shenzhen International Graduate School, Tsinghua University, advised by [Long Zeng](https://jackyzengl.github.io/). I earned my bachelor's degree from Northeastern University in 2024, ranking first in my class of 55.
 
-My research interest includes **<span style="color: #007bff;">multimodal retrieval</span>**, **<span style="color: #007bff;">multimodal understanding</span>**, and **<span style="color: #007bff;">sketch-based 3D CAD retrieval</span>**. I have published multiple papers at top-tier conferences and journals (<!-- [Google Scholar](https://scholar.google.com/citations?user=DPvWtDcAAAAJ&hl=en)<a href='https://scholar.google.com/citations?user=DPvWtDcAAAAJ&hl=en'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo="></a> -->).
+I study **<span style="color: #007bff;">multimodal retrieval</span>**. My recent work asks which reasoning steps help **<span style="color: #007bff;">multimodal large language models</span>** find the right match and which can be skipped to make retrieval faster. I also work on **<span style="color: #007bff;">3D shape retrieval and CAD generation</span>** from sketches and images.
 
-<span style="color: #007bff;">**I am actively seeking Ph.D. positions for Fall 2027.**</span> Feel free to reach out if my research background aligns with your group!
+<span style="color: #007bff;">**I am seeking Ph.D. positions for Fall 2027.**</span> If our research interests overlap, please [get in touch](mailto:chenghan24@mails.tsinghua.edu.cn).
 
 # 🔥 News
 - *2026.12*: &nbsp;🎉🎉 New paper on causal reasoning for multimodal embeddings (Causal-R1) released on arXiv.
@@ -37,10 +30,16 @@ My research interest includes **<span style="color: #007bff;">multimodal retriev
 - *2026.09*: &nbsp;🎉🎉 New paper on visual agent harness for parametric CAD modeling (Vision2CAD) released on arXiv.
 - *2026.09*: &nbsp;🎉🎉 New paper on training-free 3D point cloud adaptation (Refine Then Fusion) released on arXiv.
 - *2026.09*: &nbsp;🎉🎉 New paper on retrieval-grounded reasoning for universal multimodal embeddings (Reason What Matters) released on arXiv.
+
+<details markdown="block">
+<summary style="position: relative; z-index: 1; cursor: pointer; color: #007bff;">Earlier news</summary>
+
 - *2026.09*: &nbsp;🎉🎉 One paper on world-model-guided post-training of VLA models (WISE) released on arXiv.
 - *2026.08*: &nbsp;🎉🎉 One paper accepted as **Oral** to CIKM 2026.
 - *2026.02*: &nbsp;🎉🎉 One paper on zero-shot sketch-based 3D retrieval (Diff-SBSR) released on arXiv.
 - *2025.10*: &nbsp;🎉🎉 SDGraph paper released on arXiv.
+
+</details>
 
 # 📖 Educations
 
@@ -98,6 +97,8 @@ My research interest includes **<span style="color: #007bff;">multimodal retriev
 
 # 📝 Publications
 
+## Multimodal Learning, Large Language Models & World Models
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/causal-r1.png' alt="Causal-R1 framework" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -111,6 +112,36 @@ My research interest includes **<span style="color: #007bff;">multimodal retriev
 
 </div>
 </div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/reason.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Reason What Matters: Retrieval-Grounded Reasoning for Universal Multimodal Embeddings](https://arxiv.org/abs/2609.15296) [Co-first author]
+
+Mingzhou Jiang\*, Peixi Wu\*, <strong style="color: #007bff;">Hang Cheng</strong>\*, et al.
+
+* Equal Contribution
+
+- Retrieval-grounded reasoning for universal multimodal embeddings.
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/WISE.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[WISE: World-model-guided Imagination Scheduling for Efficient Post-training of Vision-Language-Action Models](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=DPvWtDcAAAAJ&citation_for_view=DPvWtDcAAAAJ:Tyk-4Ss8FVUC)
+
+Chenghao Zhang, Hanyu Zhao, <strong style="color: #007bff;">Hang Cheng</strong>, Tengfei Pan, Long Zeng
+
+[**Scholar**](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=DPvWtDcAAAAJ&citation_for_view=DPvWtDcAAAAJ:Tyk-4Ss8FVUC) <strong><span class='show_paper_citations' data='DPvWtDcAAAAJ:Tyk-4Ss8FVUC'></span></strong>
+
+- World-model-guided imagination scheduling for efficient post-training of vision-language-action models.
+
+</div>
+</div>
+
+## 3D Vision & CAD
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/concad.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -148,34 +179,6 @@ Xi Cheng, Chenxi Zhai, <strong style="color: #007bff;">Hang Cheng</strong>, Ming
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/reason.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[Reason What Matters: Retrieval-Grounded Reasoning for Universal Multimodal Embeddings](https://arxiv.org/abs/2609.15296) [Co-first author]
-
-Mingzhou Jiang\*, Peixi Wu\*, <strong style="color: #007bff;">Hang Cheng</strong>\*, et al.
-
-* Equal Contribution
-
-- Retrieval-grounded reasoning for universal multimodal embeddings.
-
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/WISE.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[WISE: World-model-guided Imagination Scheduling for Efficient Post-training of Vision-Language-Action Models](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=DPvWtDcAAAAJ&citation_for_view=DPvWtDcAAAAJ:Tyk-4Ss8FVUC)
-
-Chenghao Zhang, Hanyu Zhao, <strong style="color: #007bff;">Hang Cheng</strong>, Tengfei Pan, Long Zeng
-
-[**Scholar**](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=DPvWtDcAAAAJ&citation_for_view=DPvWtDcAAAAJ:Tyk-4Ss8FVUC) <strong><span class='show_paper_citations' data='DPvWtDcAAAAJ:Tyk-4Ss8FVUC'></span></strong>
-
-- World-model-guided imagination scheduling for efficient post-training of vision-language-action models.
-
-</div>
-</div>
-
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CIKM 2026 Oral</div><img src='images/MVHGNN.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -203,6 +206,8 @@ Chenghao Zhang, Hanyu Zhao, <strong style="color: #007bff;">Hang Cheng</strong>,
 
 </div>
 </div>
+
+## Other Publications
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Neurocomputing 2026</div><img src='images/MAANet.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
