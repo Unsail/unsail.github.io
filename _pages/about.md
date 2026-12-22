@@ -28,14 +28,10 @@ My research focuses on **<span style="color: #007bff;">reasoning</span>** and **
 
 - **CIKM 2026 · Oral** — Our paper on sketch-based 3D shape retrieval, [MV-HGNN](https://doi.org/10.1145/3799682.3840951), was selected for an oral presentation.
 - **Neurocomputing · Oct 2026** — We published [MAANet](https://doi.org/10.1016/j.neucom.2026.134275), a lightweight network for image super-resolution.
-
-<details markdown="block">
-<summary style="position: relative; z-index: 1; cursor: pointer; color: #007bff;">Earlier news</summary>
-
-- **IEEE Sensors Journal · Jul 2023** — Our [study of light-activated ammonia sensors](https://doi.org/10.1109/JSEN.2023.3278935) showed how to maintain sensitivity in humid conditions.
-- **IEEE Sensors Journal · Dec 2022** — We published our work on [ammonia detection with a WS₂ gas sensor](https://doi.org/10.1109/JSEN.2022.3220824).
-
-</details>
+- **2024 · Baosteel Student Scholarship** — I was one of four recipients at Northeastern University. [东北大学官方微信](https://mp.weixin.qq.com/s/oUttQ00pbHckh4rmtUi-Vg)
+- **2024 · Shenyang Model University Student** — I was one of just **three students** at Northeastern University to receive this honor. [东大人官方微信](https://mp.weixin.qq.com/s/WWUVJfNY5WRZDTk3V3reNQ)
+- **2024 · May Fourth Medal** — Northeastern University named me one of its **Top 10 Undergraduates**, the university’s highest undergraduate honor. [东北大学官方微信](https://mp.weixin.qq.com/s/-Nflz6IaghBJiD2zsESPYg)
+- **IEEE Sensors Journal · Dec 2022** — The journal selected my first-author paper on [WS₂ sensors for ammonia detection](https://doi.org/10.1109/JSEN.2022.3220824) as the **only Featured Article among 102 papers** in the issue. [东北大学新闻网](https://neunews.neu.edu.cn/info/1341/783031.htm)
 
 # 📖 Educations
 
