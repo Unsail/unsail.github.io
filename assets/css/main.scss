@@ -107,3 +107,20 @@ h1:before, .anchor:before {
     background-color: #00369f;
     font-size: .8em;
 }
+.award-more {
+    margin: 0 0 1.5rem;
+}
+.award-more > summary {
+    cursor: pointer;
+    color: #0066c5;
+    width: fit-content;
+    font-weight: 600;
+    padding: .25rem 0;
+}
+.award-more > summary .less-label,
+.award-more[open] > summary .more-label {
+    display: none;
+}
+.award-more[open] > summary .less-label {
+    display: inline;
+}

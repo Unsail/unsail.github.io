@@ -276,6 +276,10 @@ Bowen Tan, Ruiyang Chen, Muyan He, Renze Zhang, Xiang Lu, <strong style="color: 
 - *2026*: **National Scholarship for Master's Students**, Tsinghua University (清华大学硕士生国家奖学金).
 - *2025*: First-Class Scholarship, School Level, Tsinghua University (清华大学院级一等奖学金).
 - *2024*: May Fourth Medal / **Top 10 Undergraduates**, Northeastern University (东北大学十佳本科生 / 五四奖章, the university's highest undergraduate honor).
+
+<details class="award-more" id="honors-scholarships" markdown="block">
+<summary><span class="more-label">Show more (8)</span><span class="less-label">Show less</span></summary>
+
 - *2024*: Baosteel Student Scholarship (宝钢学生奖学金, one of **4 recipients** at Northeastern University).
 - *2024*: Shenyang Model University Student (沈阳市模范大学生, one of **3 recipients** at Northeastern University).
 - *2024*: Outstanding Graduate of Liaoning Province (辽宁省优秀毕业生).
@@ -285,20 +289,25 @@ Bowen Tan, Ruiyang Chen, Muyan He, Renze Zhang, Xiang Lu, <strong style="color: 
 - *2022.10*: First-Class University Scholarship, Northeastern University (东北大学校一等奖学金).
 - *2021.11*: Outstanding Student Leader, Northeastern University (东北大学优秀学生干部).
 
-<details id="competition-awards" markdown="block">
-<summary style="position: relative; z-index: 1; cursor: pointer; color: #007bff;"><strong>Competition Awards (10)</strong></summary>
+</details>
 
-**National Competitions**
+**Competition Awards**
 
 - *2023*: Third Prize, “Challenge Cup” National College Student Extracurricular Academic Science and Technology Competition (挑战杯全国大学生课外学术科技作品竞赛, 国家级三等奖).
+- *2022.09*: Second Prize, 15th Chinese Collegiate Computing Competition (第十五届中国大学生计算机设计大赛, 国家级二等奖).
+- *2022.12*: First Prize, “TI Cup” Liaoning Provincial Electronic Design Contest (2022年“TI杯”辽宁省大学生电子设计竞赛, 省部级一等奖).
+
+<details class="award-more" id="competition-awards" markdown="block">
+<summary><span class="more-label">Show more (7)</span><span class="less-label">Show less</span></summary>
+
+**More National Awards**
+
 - *2023*: Third Prize, “Arena Cup” China Collegiate Computer Game Championship (竞技世界杯大学生计算机博弈大赛, 国家级三等奖).
 - *2023.03*: Third Prize, 5th National College Student Renewable Energy Competition (第五届全国大学生可再生能源优秀科技作品竞赛, 国家级三等奖).
-- *2022.09*: Second Prize, 15th Chinese Collegiate Computing Competition (第十五届中国大学生计算机设计大赛, 国家级二等奖).
 - *2022.09*: Second Prize, 13th Chinese Collegiate Mechanical Engineering Innovation and Creativity Competition (第十三届中国大学生机械工程创新创意大赛, 国家级二等奖).
 
-**Provincial and Regional Competitions**
+**More Provincial and Regional Awards**
 
-- *2022.12*: First Prize, “TI Cup” Liaoning Provincial Electronic Design Contest (2022年“TI杯”辽宁省大学生电子设计竞赛, 省部级一等奖).
 - *2022.11*: Second Prize, Liaoning Provincial Innovation Methods Competition (2022年辽宁省创新方法竞赛, 省部级二等奖).
 - *2022.08*: First Prize, 10th National College Student Optoelectronic Design Competition, Northeast Region (第十届全国大学生光电设计竞赛东北区赛, 省部级一等奖).
 - *2022.08*: Second Prize, 17th National University Students Intelligent Car Race, Northeast Region (第十七届全国大学生智能汽车竞赛东北赛区, 省部级二等奖).
