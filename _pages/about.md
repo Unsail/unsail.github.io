@@ -153,30 +153,6 @@ Chenghao Zhang, Hanyu Zhao, <strong style="color: #007bff;">Hang Cheng</strong>,
 
 ## 3D CAD & Sketch
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/concad.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[ConCAD: Constraint-Aware Image-to-CAD Generation with Dual-Granularity Rewards](https://arxiv.org/abs/2609.34494)
-
-Chenxi Zhai, Xi Cheng, <strong style="color: #007bff;">Hang Cheng</strong>, Zhicheng Guan, Mingyu Fan, Yanzhe Tang, Pingfa Feng, Long Zeng
-
-- A constraint-aware image-to-CAD generation framework optimized via GRPO with dual-granularity rewards, achieving state-of-the-art IoU, Chamfer Distance, and geometric constraint satisfaction on DeepCAD and Zero2CAD.
-
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/vision2cad.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[Vision2CAD: A Visual Agent Harness for Explicit Geometry Referencing and Localization in Parametric CAD Modeling](https://arxiv.org/abs/2609.22688)
-
-Xi Cheng, Chenxi Zhai, <strong style="color: #007bff;">Hang Cheng</strong>, Mingyu Fan, Pingfa Feng, Long Zeng
-
-- A visual agent harness combining VLM reasoning with deterministic CAD kernel operations for explicit geometry referencing and localization in parametric CAD modeling.
-
-</div>
-</div>
-
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/refine_fusion.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -217,6 +193,30 @@ Xi Cheng, Chenxi Zhai, <strong style="color: #007bff;">Hang Cheng</strong>, Ming
 </div>
 </div>
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/concad.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[ConCAD: Constraint-Aware Image-to-CAD Generation with Dual-Granularity Rewards](https://arxiv.org/abs/2609.34494)
+
+Chenxi Zhai, Xi Cheng, <strong style="color: #007bff;">Hang Cheng</strong>, Zhicheng Guan, Mingyu Fan, Yanzhe Tang, Pingfa Feng, Long Zeng
+
+- A constraint-aware image-to-CAD generation framework optimized via GRPO with dual-granularity rewards, achieving state-of-the-art IoU, Chamfer Distance, and geometric constraint satisfaction on DeepCAD and Zero2CAD.
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/vision2cad.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Vision2CAD: A Visual Agent Harness for Explicit Geometry Referencing and Localization in Parametric CAD Modeling](https://arxiv.org/abs/2609.22688)
+
+Xi Cheng, Chenxi Zhai, <strong style="color: #007bff;">Hang Cheng</strong>, Mingyu Fan, Pingfa Feng, Long Zeng
+
+- A visual agent harness combining VLM reasoning with deterministic CAD kernel operations for explicit geometry referencing and localization in parametric CAD modeling.
+
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2025</div><img src='images/SDGraph.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -249,20 +249,6 @@ Muyan He\*, <strong style="color: #007bff;">Hang Cheng</strong>\*, Xin Di, Yubin
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IEEE SJ 2023</div><img src='images/WS2_CuO.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[Multiple Photo-Excited NH3 Gas Sensors Based on WS2/CuO Heterostructures With High Sensitivity and Reliable Anti-Humidity Ability](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=DPvWtDcAAAAJ&citation_for_view=DPvWtDcAAAAJ:9yKSN-GCB0IC)
-
-Bowen Tan, Ruiyang Chen, Muyan He, Renze Zhang, Xiang Lu, <strong style="color: #007bff;">Hang Cheng</strong>, Jing Zhou, Zhenyu Yuan
-
-[**Scholar**](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=DPvWtDcAAAAJ&citation_for_view=DPvWtDcAAAAJ:9yKSN-GCB0IC) <strong><span class='show_paper_citations' data='DPvWtDcAAAAJ:9yKSN-GCB0IC'></span></strong>
-
-- Photo-excited NH3 gas sensors based on WS2/CuO heterostructures with high sensitivity and reliable anti-humidity ability.
-
-</div>
-</div>
-
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">IEEE SJ 2022</div><img src='images/WS2.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -277,27 +263,53 @@ Bowen Tan, Ruiyang Chen, Muyan He, Renze Zhang, Xiang Lu, <strong style="color: 
 </div>
 </div>
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IEEE SJ 2023</div><img src='images/WS2_CuO.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Multiple Photo-Excited NH3 Gas Sensors Based on WS2/CuO Heterostructures With High Sensitivity and Reliable Anti-Humidity Ability](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=DPvWtDcAAAAJ&citation_for_view=DPvWtDcAAAAJ:9yKSN-GCB0IC)
+
+Bowen Tan, Ruiyang Chen, Muyan He, Renze Zhang, Xiang Lu, <strong style="color: #007bff;">Hang Cheng</strong>, Jing Zhou, Zhenyu Yuan
+
+[**Scholar**](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=DPvWtDcAAAAJ&citation_for_view=DPvWtDcAAAAJ:9yKSN-GCB0IC) <strong><span class='show_paper_citations' data='DPvWtDcAAAAJ:9yKSN-GCB0IC'></span></strong>
+
+- Photo-excited NH3 gas sensors based on WS2/CuO heterostructures with high sensitivity and reliable anti-humidity ability.
+
+</div>
+</div>
+
 # 🎖 Honors and Awards
 
-**Honors**
-- *2024*: Shenyang Model University Student (沈阳市模范大学生).
+**Honors and Scholarships**
+
+- *2026*: **National Scholarship for Master's Students**, Tsinghua University (清华大学硕士生国家奖学金).
+- *2025*: First-Class Scholarship, School Level, Tsinghua University (清华大学院级一等奖学金).
+- *2024*: May Fourth Medal / **Top 10 Undergraduates**, Northeastern University (东北大学十佳本科生 / 五四奖章, the university's highest undergraduate honor).
+- *2024*: Baosteel Student Scholarship (宝钢学生奖学金, one of **4 recipients** at Northeastern University).
+- *2024*: Shenyang Model University Student (沈阳市模范大学生, one of **3 recipients** at Northeastern University).
 - *2024*: Outstanding Graduate of Liaoning Province (辽宁省优秀毕业生).
-- *2024*: May Fourth Medal / <strong style="color: #007bff;">Top 10</strong> Undergraduates of Northeastern University (五四奖章 / 东北大学十佳本科生, the highest undergraduate honor).
-- *2024*: Baosteel Scholarship (宝钢奖学金, awarded to <strong style="color: #007bff;">only 4 students</strong> university-wide).
+- *2023.10*: First-Class University Scholarship, Northeastern University (东北大学校一等奖学金).
+- *2022.11*: Exemplary Student, Northeastern University (东北大学优秀学生标兵).
+- *2022.10*: **National Scholarship for Undergraduates** (本科生国家奖学金, the **only recipient** in my major).
+- *2022.10*: First-Class University Scholarship, Northeastern University (东北大学校一等奖学金).
+- *2021.11*: Outstanding Student Leader, Northeastern University (东北大学优秀学生干部).
+
+<details id="competition-awards" markdown="block">
+<summary style="position: relative; z-index: 1; cursor: pointer; color: #007bff;"><strong>Competition Awards (10)</strong></summary>
 
 **National Competitions**
-- *2023.11*: Second Prize, 18th "Challenge Cup" National Competition (第十八届"挑战杯"全国大学生课外学术科技作品竞赛, 国家级二等奖).
-- *2023.09*: Second Prize, 11th China TRIZ Cup Innovation Method Contest (第十一届中国TRIZ杯大学生创新方法大赛, 国家级二等奖).
-- *2022.09*: Second Prize, 15th China Collegiate Computing Contest (第十五届中国大学生计算机设计大赛, 国家级二等奖).
-- *2023.08*: Third Prize, 16th China Collegiate Computing Contest (第十六届中国大学生计算机设计大赛, 国家级三等奖).
-- *2023.03*: Third Prize, 5th National College Student Renewable Energy Competition (第五届全国大学生可再生能源优秀科技作品竞赛, 国家级三等奖).
-- *2023.09*: Third Prize, 2023 "Arena Cup" China Collegiate Computer Game Championship (2023"竞技世界杯"中国大学生计算机博弈大赛, 国家级三等奖).
 
-**Provincial Competitions**
-- *2023.08*: First Prize, 11th National College Student Optoelectronic Design Competition (Northeast Region) (第十一届全国大学生光电设计竞赛东北区赛, 省部级一等奖).
-- *2023.07*: First Prize, 10th Liaoning Provincial Innovation and Entrepreneurship Annual Meeting (Project Presentation) (第十届辽宁省大学生创新创业年会（项目展示）, 省部级一等奖).
-- *2023.07*: First Prize, 10th Liaoning Provincial Innovation and Entrepreneurship Annual Meeting (Academic Paper) (第十届辽宁省大学生创新创业年会（学术论文）, 省部级一等奖).
-- *2023.05*: First Prize, 16th "Challenge Cup" Liaoning Provincial Competition (第十六届"挑战杯"辽宁省大学生课外学术科技作品竞赛, 省部级一等奖).
-- *2022.12*: First Prize, 2022 "TI Cup" Liaoning Provincial Electronic Design Contest (2022年"TI杯"辽宁省大学生电子设计竞赛, 省部级一等奖).
-- *2022.08*: First Prize, 10th National College Student Optoelectronic Design Competition (Northeast Region) (第十届全国大学生光电设计竞赛东北区赛, 省部级一等奖).
-- *2022.05*: First Prize, 2023 Liaoning Provincial College Student Computer Design Contest (2023年辽宁省大学生计算机设计竞赛, 省部级一等奖).
+- *2023*: Third Prize, “Challenge Cup” National College Student Extracurricular Academic Science and Technology Competition (挑战杯全国大学生课外学术科技作品竞赛, 国家级三等奖).
+- *2023*: Third Prize, “Arena Cup” China Collegiate Computer Game Championship (竞技世界杯大学生计算机博弈大赛, 国家级三等奖).
+- *2023.03*: Third Prize, 5th National College Student Renewable Energy Competition (第五届全国大学生可再生能源优秀科技作品竞赛, 国家级三等奖).
+- *2022.09*: Second Prize, 15th Chinese Collegiate Computing Competition (第十五届中国大学生计算机设计大赛, 国家级二等奖).
+- *2022.09*: Second Prize, 13th Chinese Collegiate Mechanical Engineering Innovation and Creativity Competition (第十三届中国大学生机械工程创新创意大赛, 国家级二等奖).
+
+**Provincial and Regional Competitions**
+
+- *2022.12*: First Prize, “TI Cup” Liaoning Provincial Electronic Design Contest (2022年“TI杯”辽宁省大学生电子设计竞赛, 省部级一等奖).
+- *2022.11*: Second Prize, Liaoning Provincial Innovation Methods Competition (2022年辽宁省创新方法竞赛, 省部级二等奖).
+- *2022.08*: First Prize, 10th National College Student Optoelectronic Design Competition, Northeast Region (第十届全国大学生光电设计竞赛东北区赛, 省部级一等奖).
+- *2022.08*: Second Prize, 17th National University Students Intelligent Car Race, Northeast Region (第十七届全国大学生智能汽车竞赛东北赛区, 省部级二等奖).
+- *2022.05*: Second Prize, Liaoning Provincial College Student Computer Design Contest (2022年辽宁省大学生计算机设计竞赛, 省部级二等奖).
+
+</details>
