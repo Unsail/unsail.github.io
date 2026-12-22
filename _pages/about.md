@@ -25,19 +25,15 @@ My research focuses on **<span style="color: #007bff;">reasoning</span>** and **
 <span style="color: #007bff;">**I am seeking Ph.D. positions for Fall 2027.**</span> If our research interests overlap, please [get in touch](mailto:chenghan24@mails.tsinghua.edu.cn).
 
 # 🔥 News
-- *2026.12*: &nbsp;🎉🎉 New paper on causal reasoning for multimodal embeddings (Causal-R1) released on arXiv.
-- *2026.09*: &nbsp;🎉🎉 New paper on constraint-aware image-to-CAD generation (ConCAD) released on arXiv.
-- *2026.09*: &nbsp;🎉🎉 New paper on visual agent harness for parametric CAD modeling (Vision2CAD) released on arXiv.
-- *2026.09*: &nbsp;🎉🎉 New paper on training-free 3D point cloud adaptation (Refine Then Fusion) released on arXiv.
-- *2026.09*: &nbsp;🎉🎉 New paper on retrieval-grounded reasoning for universal multimodal embeddings (Reason What Matters) released on arXiv.
+
+- **CIKM 2026 · Oral** — Our paper on sketch-based 3D shape retrieval, [MV-HGNN](https://doi.org/10.1145/3799682.3840951), was selected for an oral presentation.
+- **Neurocomputing · Oct 2026** — We published [MAANet](https://doi.org/10.1016/j.neucom.2026.134275), a lightweight network for image super-resolution.
 
 <details markdown="block">
 <summary style="position: relative; z-index: 1; cursor: pointer; color: #007bff;">Earlier news</summary>
 
-- *2026.09*: &nbsp;🎉🎉 One paper on world-model-guided post-training of VLA models (WISE) released on arXiv.
-- *2026.08*: &nbsp;🎉🎉 One paper accepted as **Oral** to CIKM 2026.
-- *2026.02*: &nbsp;🎉🎉 One paper on zero-shot sketch-based 3D retrieval (Diff-SBSR) released on arXiv.
-- *2025.10*: &nbsp;🎉🎉 SDGraph paper released on arXiv.
+- **IEEE Sensors Journal · Jul 2023** — Our [study of light-activated ammonia sensors](https://doi.org/10.1109/JSEN.2023.3278935) showed how to maintain sensitivity in humid conditions.
+- **IEEE Sensors Journal · Dec 2022** — We published our work on [ammonia detection with a WS₂ gas sensor](https://doi.org/10.1109/JSEN.2022.3220824).
 
 </details>
 
