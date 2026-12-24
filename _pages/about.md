@@ -185,6 +185,20 @@ Chenghao Zhang, Hanyu Zhao, <strong style="color: #007bff;">Hang Cheng</strong>,
 </div>
 </div>
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Research Square 2026</div><img src='images/cstnet-plus-plus.png' alt="CstNet++ surface constraint learning framework" width="100%" style="padding-top: 2.25rem;"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[CstNet++: Analytic Surface Constraint Learning for Parametric Point Clouds](https://doi.org/10.21203/rs.3.rs-11958520/v1)
+
+Xi Cheng, Mingyu Fan, Pingfa Feng, Chenxi Zhai, <strong style="color: #007bff;">Hang Cheng</strong>, Long Zeng
+
+[PDF](https://assets-eu.researchsquare.com/files/rs-11958520/v1_covered_4d9248a7-6857-4437-82f8-fcc333309f25.pdf?c=1797511081)
+
+- CstNet++ learns the type, direction, dimensions, and location of analytic surfaces from CAD point clouds for part classification and machining feature recognition.
+
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/concad.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -197,14 +211,16 @@ Chenxi Zhai, Xi Cheng, <strong style="color: #007bff;">Hang Cheng</strong>, Zhic
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/vision2cad.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/dip-cad.png' alt="DIP-CAD workflow for generating editable parametric models" width="100%" style="padding-top: 2.25rem;"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[Vision2CAD: A Visual Agent Harness for Explicit Geometry Referencing and Localization in Parametric CAD Modeling](https://arxiv.org/abs/2609.22688)
+[A Design-Intent-Preserving Agent Harness for Parametric CAD Modeling](https://arxiv.org/abs/2609.22688)
 
-Xi Cheng, Chenxi Zhai, <strong style="color: #007bff;">Hang Cheng</strong>, Mingyu Fan, Pingfa Feng, Long Zeng
+Xi Cheng, Chenxi Zhai, Jie Xu, <strong style="color: #007bff;">Hang Cheng</strong>, Mingyu Fan, Pingfa Feng, Long Zeng
 
-- A visual agent harness combining VLM reasoning with deterministic CAD kernel operations for explicit geometry referencing and localization in parametric CAD modeling.
+[Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=DPvWtDcAAAAJ&sortby=pubdate&citation_for_view=DPvWtDcAAAAJ:ufrVoPGSRksC)
+
+- DIP-CAD generates editable CAD models from images using explicit geometry references and sketch constraints to preserve design intent when parameters change.
 
 </div>
 </div>
